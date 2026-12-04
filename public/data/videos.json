@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-11-30T19:36:29.541Z",
-  "totalVideos": 15,
+  "lastUpdated": "2026-12-04T12:33:28.438Z",
+  "totalVideos": 11,
   "grandPrixWeekends": [
+    {
+      "name": "2026 Abu Dhabi Grand Prix",
+      "videos": [
+        {
+          "videoId": "1l_DHESJufo",
+          "title": "FP1 Highlights | 2026 Abu Dhabi Grand Prix",
+          "description": "Catch up on all the action from the final FP1 session of the season!\n\nFor more F1® videos, visit: https://www.Formula1.com\n\nVisit our store: https://f1store.formula1.com/\n\nFollow F1®:\nhttps://www.instagram.com/F1\nhttps://www.facebook.com/Formula1/\nhttps://www.twitter.com/F1\nhttps://www.twitch.tv/formula1\nhttps://www.tiktok.com/@f1\n\n#F1 #AbuDhabiGP",
+          "publishedAt": "2026-12-04T12:04:25.000Z",
+          "thumbnail": "https://i.ytimg.com/vi/1l_DHESJufo/hqdefault.jpg"
+        }
+      ],
+      "latestDate": "2026-12-04T12:04:25.000Z"
+    },
     {
       "name": "2026 Qatar Grand Prix",
       "videos": [
@@ -83,47 +96,6 @@
         }
       ],
       "latestDate": "2026-11-22T07:03:23.000Z"
-    },
-    {
-      "name": "2026 Sao Paulo Grand Prix",
-      "videos": [
-        {
-          "videoId": "OwQ4ernSM00",
-          "title": "FP1 Highlights | 2026 Sao Paulo Grand Prix",
-          "description": "Kimi Antonelli takes to the track for the first time since securing the championship, as he joins a host of rookies during first practice in Brazil!\n\nFor more F1® videos, visit: https://www.Formula1.com\n\nVisit our store: https://f1store.formula1.com/\n\nFollow F1®:\nhttps://www.instagram.com/F1\nhttps://www.facebook.com/Formula1/\nhttps://www.twitter.com/F1\nhttps://www.twitch.tv/formula1\nhttps://www.tiktok.com/@f1\n\n#F1 #BrazilGP",
-          "publishedAt": "2026-11-06T18:22:52.000Z",
-          "thumbnail": "https://i.ytimg.com/vi/OwQ4ernSM00/hqdefault.jpg"
-        },
-        {
-          "videoId": "h_IJImSl3r4",
-          "title": "FP2 Highlights | 2026 Sao Paulo Grand Prix",
-          "description": "Catch up on the second session in Sao Paulo with the full F1 field returning to their cars for long runs, as rainclouds loom.\n\nFor more F1® videos, visit: https://www.Formula1.com\n\nVisit our store: https://f1store.formula1.com/\n\nFollow F1®:\nhttps://www.instagram.com/F1\nhttps://www.facebook.com/Formula1/\nhttps://www.twitter.com/F1\nhttps://www.twitch.tv/formula1\nhttps://www.tiktok.com/@f1\n\n#F1 #BrazilGP",
-          "publishedAt": "2026-11-06T21:04:12.000Z",
-          "thumbnail": "https://i.ytimg.com/vi/h_IJImSl3r4/hqdefault.jpg"
-        },
-        {
-          "videoId": "Cn4C153hCLk",
-          "title": "Qualifying Highlights | 2026 Sao Paulo Grand Prix",
-          "description": "With multiple grid penalties at play in a dramatic rain-affected Qualifying, who will come out on top and secure pole position for the Sao Paulo grand Prix?\n\nFor more F1® videos, visit: https://www.Formula1.com\n\nVisit our store: https://f1store.formula1.com/\n\nFollow F1®:\nhttps://www.instagram.com/F1\nhttps://www.facebook.com/Formula1/\nhttps://www.twitter.com/F1\nhttps://www.twitch.tv/formula1\nhttps://www.tiktok.com/@f1\n\n#F1 #BrazilGP",
-          "publishedAt": "2026-11-07T21:16:28.000Z",
-          "thumbnail": "https://i.ytimg.com/vi/Cn4C153hCLk/hqdefault.jpg"
-        },
-        {
-          "videoId": "lkb5kqDJYXk",
-          "title": "Race Highlights | 2026 Sao Paulo Grand Prix",
-          "description": "With incredible drives through the field and an opportunity for Mercedes to clinch the Constructors' Championship, catch up on all the action from a thrilling wet race in São Paulo!\n\nFor more F1® videos, visit: https://www.Formula1.com\n\nVisit our store: https://f1store.formula1.com/\n\nFollow F1®:\nhttps://www.instagram.com/F1\nhttps://www.facebook.com/Formula1/\nhttps://www.twitter.com/F1\nhttps://www.twitch.tv/formula1\nhttps://www.tiktok.com/@f1\n\n#F1 #BrazilGP",
-          "publishedAt": "2026-11-08T19:57:16.000Z",
-          "thumbnail": "https://i.ytimg.com/vi/lkb5kqDJYXk/hqdefault.jpg"
-        },
-        {
-          "videoId": "zKV-Jjio8Yk",
-          "title": "FP3 Highlights | 2026 Sao Paulo Grand Prix",
-          "description": "Catch up on all the action from the final hour of practice in Sao Paulo!\n\nFor more F1® videos, visit: https://www.Formula1.com\n\nVisit our store: https://f1store.formula1.com/\n\nFollow F1®:\nhttps://www.instagram.com/F1\nhttps://www.facebook.com/Formula1/\nhttps://www.twitter.com/F1\nhttps://www.twitch.tv/formula1\nhttps://www.tiktok.com/@f1\n\n#F1 #BrazilGP",
-          "publishedAt": "2026-11-07T16:48:35.000Z",
-          "thumbnail": "https://i.ytimg.com/vi/zKV-Jjio8Yk/hqdefault.jpg"
-        }
-      ],
-      "latestDate": "2026-11-08T19:57:16.000Z"
     }
   ]
 }
