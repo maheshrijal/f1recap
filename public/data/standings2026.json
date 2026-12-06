@@ -1,7 +1,7 @@
 {
   "season": "2026",
   "round": "23",
-  "updatedAt": "2026-12-06T15:52:38.542Z",
+  "updatedAt": "2026-12-06T22:38:45.685Z",
   "seasonStarted": true,
   "source": "jolpica",
   "drivers": [
@@ -10,7 +10,7 @@
       "driverCode": "ANT",
       "driverName": "Andrea Kimi Antonelli",
       "constructorName": "Mercedes",
-      "points": 427,
+      "points": 442,
       "wins": 10
     },
     {
@@ -18,39 +18,39 @@
       "driverCode": "VER",
       "driverName": "Max Verstappen",
       "constructorName": "Red Bull",
-      "points": 316,
-      "wins": 4
+      "points": 341,
+      "wins": 5
     },
     {
       "position": 3,
       "driverCode": "RUS",
       "driverName": "George Russell",
       "constructorName": "Mercedes",
-      "points": 282,
+      "points": 292,
       "wins": 3
     },
     {
       "position": 4,
-      "driverCode": "HAM",
-      "driverName": "Lewis Hamilton",
-      "constructorName": "Ferrari",
-      "points": 275,
-      "wins": 1
-    },
-    {
-      "position": 5,
       "driverCode": "NOR",
       "driverName": "Lando Norris",
       "constructorName": "McLaren",
-      "points": 274,
+      "points": 286,
       "wins": 3
+    },
+    {
+      "position": 5,
+      "driverCode": "HAM",
+      "driverName": "Lewis Hamilton",
+      "constructorName": "Ferrari",
+      "points": 283,
+      "wins": 1
     },
     {
       "position": 6,
       "driverCode": "LEC",
       "driverName": "Charles Leclerc",
       "constructorName": "Ferrari",
-      "points": 256,
+      "points": 262,
       "wins": 1
     },
     {
@@ -58,7 +58,7 @@
       "driverCode": "PIA",
       "driverName": "Oscar Piastri",
       "constructorName": "McLaren",
-      "points": 182,
+      "points": 200,
       "wins": 0
     },
     {
@@ -66,7 +66,7 @@
       "driverCode": "HAD",
       "driverName": "Isack Hadjar",
       "constructorName": "Red Bull",
-      "points": 126,
+      "points": 130,
       "wins": 0
     },
     {
@@ -82,7 +82,7 @@
       "driverCode": "GAS",
       "driverName": "Pierre Gasly",
       "constructorName": "Alpine F1 Team",
-      "points": 52,
+      "points": 54,
       "wins": 0
     },
     {
@@ -106,7 +106,7 @@
       "driverCode": "BEA",
       "driverName": "Oliver Bearman",
       "constructorName": "Haas F1 Team",
-      "points": 23,
+      "points": 24,
       "wins": 0
     },
     {
@@ -210,26 +210,26 @@
     {
       "position": 1,
       "constructorName": "Mercedes",
-      "points": 709,
+      "points": 734,
       "wins": 13
     },
     {
       "position": 2,
       "constructorName": "Ferrari",
-      "points": 531,
+      "points": 545,
       "wins": 2
     },
     {
       "position": 3,
-      "constructorName": "Red Bull",
-      "points": 456,
-      "wins": 4
+      "constructorName": "McLaren",
+      "points": 486,
+      "wins": 3
     },
     {
       "position": 4,
-      "constructorName": "McLaren",
-      "points": 456,
-      "wins": 3
+      "constructorName": "Red Bull",
+      "points": 485,
+      "wins": 5
     },
     {
       "position": 5,
@@ -240,13 +240,13 @@
     {
       "position": 6,
       "constructorName": "Alpine F1 Team",
-      "points": 87,
+      "points": 89,
       "wins": 0
     },
     {
       "position": 7,
       "constructorName": "Haas F1 Team",
-      "points": 31,
+      "points": 32,
       "wins": 0
     },
     {
