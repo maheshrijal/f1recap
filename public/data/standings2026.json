@@ -1,7 +1,7 @@
 {
   "season": "2026",
   "round": "23",
-  "updatedAt": "2026-12-06T22:38:45.685Z",
+  "updatedAt": "2026-12-07T04:00:50.158Z",
   "seasonStarted": true,
   "source": "jolpica",
   "drivers": [
@@ -26,7 +26,7 @@
       "driverCode": "RUS",
       "driverName": "George Russell",
       "constructorName": "Mercedes",
-      "points": 292,
+      "points": 294,
       "wins": 3
     },
     {
@@ -34,7 +34,7 @@
       "driverCode": "NOR",
       "driverName": "Lando Norris",
       "constructorName": "McLaren",
-      "points": 286,
+      "points": 284,
       "wins": 3
     },
     {
@@ -210,7 +210,7 @@
     {
       "position": 1,
       "constructorName": "Mercedes",
-      "points": 734,
+      "points": 736,
       "wins": 13
     },
     {
@@ -221,15 +221,15 @@
     },
     {
       "position": 3,
-      "constructorName": "McLaren",
-      "points": 486,
-      "wins": 3
-    },
-    {
-      "position": 4,
       "constructorName": "Red Bull",
       "points": 485,
       "wins": 5
+    },
+    {
+      "position": 4,
+      "constructorName": "McLaren",
+      "points": 484,
+      "wins": 3
     },
     {
       "position": 5,
